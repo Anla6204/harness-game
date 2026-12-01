@@ -24,3 +24,7 @@ Work in the user's language. First read [lifecycle](references/lifecycle.md) and
 Keep full logs and large media in files. Put paths and brief outcomes in checkpoints. Preserve approved requirements when condensing context. Agent instructions guide checkpointing, so inspect uncommitted changes after abrupt interruption.
 
 For authorized production, continue through the agreed phase and consolidate human review at its end. At every task/asset boundary follow references/budget.md; stop and hand off when an applicable measured remaining budget is below 5%. Treat unavailable telemetry as unknown. Read lifecycle.md for the full execution and review rules.
+
+## Continuous work
+
+When the user authorizes continuous execution, apply the Turn completion contract in references/lifecycle.md before every final response. An intermediate build belongs in a progress update. Continue the remaining finite phase backlog in the same turn. Reuse current authorization and checkpoint after each task. Pause at the agreed phase review or a concrete stop condition.
