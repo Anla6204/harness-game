@@ -36,7 +36,13 @@ def packet(root, db, role, task):
     decisions = db.execute("SELECT id, body FROM events WHERE kind='decision' ORDER BY id").fetchall()
     checkpoints = db.execute("SELECT body FROM events WHERE kind=? ORDER BY id DESC LIMIT 1", ("checkpoint:" + task,)).fetchall()
     return "\n\n".join([
-        "# Game agent assignment", SKILLS[role], "# Brief", brief,
+        "# Game agent assignment", SKILLS[role],
+        "Resume the current phase. Continue means continue that phase. Before implementation, read "
+        ".game/status.md, .game/design.md and .game/tools.md if present. Resolve missing design "
+        "choices and verify required tools first. Follow the installed harness-game lifecycle skill. "
+        "Never silently switch engine or delivery platform. During brainstorming propose and ask "
+        "the next consequential question. Respect read-only mode and identify unsaved decisions.",
+        "# Brief", brief,
         "# Confirmed decisions", json.dumps(decisions, ensure_ascii=False),
         "# Current task", task, "# Latest checkpoint", json.dumps(checkpoints, ensure_ascii=False),
         "Inspect the workspace and Git diff before continuing. Preserve confirmed decisions. "
