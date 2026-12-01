@@ -39,3 +39,30 @@ Doctor tìm executable trên PATH. Unity/Unreal/Blender cần cấu hình đư�
 ```sh
 python -m unittest discover -s tests -v
 ```
+
+
+## Cài bộ skill vào project game
+
+Python 3.10+ được dùng cho bộ cài và trạng thái. Từ repo harness-game đã tải, chạy một lệnh phù hợp với client đang sử dụng.
+
+```sh
+python install.py --project "D:/Games/MyGame" --client codex
+python install.py --project "D:/Games/MyGame" --client claude
+python install.py --project "D:/Games/MyGame" --client gemini
+python install.py --project "D:/Games/MyGame" --client opencode
+```
+
+Mỗi lệnh cài skill router và các tài liệu chuyên môn vào thư mục skill của client, chép runtime vào `.harness-game`, thêm hướng dẫn vào AGENTS.md, CLAUDE.md hoặc GEMINI.md. Nội dung hướng dẫn có sẵn được giữ. Cài lại cùng phiên bản là idempotent. Nếu tệp đích đã khác, bộ cài dừng trước khi ghi; sao lưu thay đổi rồi xóa các tệp harness cần nâng cấp và cài lại.
+
+Mở project đó bằng client và yêu cầu “Dùng harness-game giúp tôi hoàn thiện ý tưởng game Đồng Tháp”. Agent đọc router, chọn workflow, thảo luận và lưu trạng thái. Có thể dùng yêu cầu tự nhiên liên quan game để kích hoạt theo mô tả skill và hướng dẫn project. Việc kích hoạt thực tế phụ thuộc phiên bản, quyền và cơ chế nạp skill của client.
+
+DeepSeek sử dụng bộ cài opencode khi chạy qua OpenCode. Bộ này không đăng ký skill vào website trò chuyện của nhà cung cấp model. Chuyển agent bằng cách cài thêm client tương ứng vào cùng project và giữ `.game` khi chuyển máy. Agent tự chạy các lệnh checkpoint theo hướng dẫn; chưa có hook cưỡng chế lưu khi process bị kill.
+
+Workflow chuyên môn gồm discovery, gameplay/narrative, thiết lập công cụ và asset, triển khai/debug, kiểm chứng. Chỉ đọc tài liệu liên quan mỗi lượt. Chưa đo mức tiết kiệm token. Các hướng dẫn tool hỗ trợ khám phá và xác minh công cụ đã có; chưa kèm binary engine, MCP server hoặc adapter dịch vụ tạo 3D.
+
+Tham chiếu cấu trúc skill của client
+
+- https://learn.chatgpt.com/docs/customization/overview
+- https://code.claude.com/docs/en/skills
+- https://geminicli.com/docs/cli/tutorials/skills-getting-started/
+- https://opencode.ai/docs/skills/
