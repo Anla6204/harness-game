@@ -30,3 +30,22 @@ Collect subjective feel/art feedback for the phase review while continuing indep
 ## Token budget checkpoints
 
 After every completed task or asset, after validation/checkpointing, and before starting the next operation, read [budget](budget.md). Apply the user's stop threshold of strictly below 5% only to an actual reported remaining-token/quota percentage. Persist progress before pausing. The phase-review rule yields to this early-stop condition.
+
+## Turn completion contract
+
+Before any final response, compare the whole authorized phase backlog against its exit criteria. Completing one task, producing an intermediate executable, passing tests or writing a checkpoint does not complete the phase. Report these as a progress update and immediately start the next ready task in the same turn.
+
+When asked to work continuously, read .game/tasks.md and .game/status.md. Record the phase goal and concrete exit criteria. Use an already agreed milestone. If missing, derive a finite milestone from the approved design and list its task IDs in a progress update; continue without routine confirmation. A useful gameplay milestone is a complete agreed player loop with required integrations and checks. Avoid redefining a phase as the single task just completed.
+
+Execution loop:
+1. Select the next incomplete task whose dependencies and required capabilities are satisfied.
+2. Implement, run relevant checks, fix recoverable failures and checkpoint.
+3. Inspect actual budget telemetry as specified in budget.md.
+4. Re-evaluate the remaining phase backlog. Continue with the next ready task.
+5. If blocked, record the reason and try other independent authorized tasks. If all remaining work is blocked, provide the exact blocker and handoff.
+
+End the turn only for completed phase exit criteria, a user request to stop, an unavoidable required user decision/permission, all remaining tasks concretely blocked, an actual usage interruption or the measured budget stop condition. Unknown quota does not justify ending a turn. Pending subjective playtesting is collected for phase review and only blocks work that genuinely depends on its answer.
+
+At a legitimate stop, report the phase outcome and remaining gaps. If it is an early stop, identify the unfinished task IDs and why each remaining path cannot proceed. Do not ask the user to repeat "continue" for work already authorized.
+
+The host can terminate a turn independently. A skill cannot reopen a finished turn or guarantee unattended execution across host limits. Cross-turn automation requires an external runner and is not implemented here.
