@@ -37,6 +37,11 @@ def packet(root, db, role, task):
     checkpoints = db.execute("SELECT body FROM events WHERE kind=? ORDER BY id DESC LIMIT 1", ("checkpoint:" + task,)).fetchall()
     return "\n\n".join([
         "# Game agent assignment", SKILLS[role],
+        "For authorized continuous work, finish the finite approved phase backlog before the final "
+        "response. Check .game/tasks.md and .game/status.md. Intermediate builds are progress "
+        "updates: validate, checkpoint, then start the next ready task in the same turn. "
+        "Stop only at phase completion or a concrete blocker, required user decision, user stop "
+        "or measured budget stop. Unknown quota is not a stop condition.",
         "Resume the current phase. Continue means continue that phase. Before implementation, read "
         ".game/status.md, .game/design.md and .game/tools.md if present. Resolve missing design "
         "choices and verify required tools first. Follow the installed harness-game lifecycle skill. "
