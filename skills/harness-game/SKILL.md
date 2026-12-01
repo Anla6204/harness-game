@@ -22,3 +22,5 @@ Work in the user's language. First read [lifecycle](references/lifecycle.md) and
 7. On model handoff, retain the project and `.game` directory. Review current files against the latest checkpoint. Resume pending work. Reuse existing asset job IDs.
 
 Keep full logs and large media in files. Put paths and brief outcomes in checkpoints. Preserve approved requirements when condensing context. Agent instructions guide checkpointing, so inspect uncommitted changes after abrupt interruption.
+
+For authorized production, continue through the agreed phase and consolidate human review at its end. At every task/asset boundary follow references/budget.md; stop and hand off when an applicable measured remaining budget is below 5%. Treat unavailable telemetry as unknown. Read lifecycle.md for the full execution and review rules.
