@@ -5,7 +5,7 @@ description: Build games with persistent project context. Use for game ideas, br
 
 # Game development workflow
 
-Work in the user's language. For unresolved design choices, use the client's native structured question tool when available and permitted. Read the Interactive questions section in references/discovery.md before asking; use chat choices only when the tool is unavailable. Apply this to gameplay and narrative discussions as well. Load only the relevant reference below. Treat each role as a focused workflow within the current agent.
+Work in the user's language. First read [lifecycle](references/lifecycle.md) and resume the current phase. Treat 'continue' as continuation of that phase and 'start' as authorization to resolve its prerequisites before production. For unresolved design choices, use the client's native structured question tool when available and permitted. Read the Interactive questions section in references/discovery.md before asking; use chat choices only when the tool is unavailable. Apply this to gameplay and narrative discussions as well. Load only the relevant reference below. Treat each role as a focused workflow within the current agent.
 
 1. Locate the project root and read existing project instructions. Inspect `.game/brief.md`, Git status and the current task checkpoint before changing files.
 2. For a new project, clarify the idea then initialize using `python .harness-game/game_harness.py init --idea "agreed brief"`. Run from the game project root. Preserve existing `.game` state.
@@ -14,6 +14,7 @@ Work in the user's language. For unresolved design choices, use the client's nat
    - Idea or unclear requirements → [discovery](references/discovery.md)
    - Gameplay, missions or story → [design](references/design.md)
    - Engines, MCP, CLI, Blender, Meshy or Tripo → [tools](references/tools.md)
+   - Slice planning, assets and scene budgets → [preproduction](references/preproduction.md)
    - Implementation or debugging → [build](references/build.md)
    - Playtesting or delivery → [verify](references/verify.md)
 5. Record user-approved decisions with `python .harness-game/game_harness.py decision "decision and rationale"`. Mark replaced decisions explicitly by their ID. Keep proposals and unanswered questions in `.game/design.md`.
