@@ -5,3 +5,5 @@ Read acceptance criteria before evaluating. Build and launch the actual target w
 Distinguish compilation, launch, gameplay and human feedback. Mark unexecuted checks as pending with the missing dependency. Do not infer a pass from generated code or an agent's exit code. Feed reproducible failures into the task list and retest after fixes. Invite user feedback on feel, pacing and aesthetics using a runnable build or actual recorded evidence.
 
 Evaluate separate acceptance categories for functional rules, engine compile/build, actual runtime interactions, visual/style target and performance on the target platform. Report pass/fail/pending with evidence for each relevant category. Unit tests alone cannot mark a playable slice verified. After user feedback, reopen the relevant task, update reproduction steps and rerun affected checks. Delivery includes artifact path, engine version, launch recipe, known gaps and next task.
+
+Collect intermediate validation evidence and proceed with other ready tasks within the phase. Consolidate manual playtesting and subjective review at the agreed phase milestone. Apply budget.md early-stop policy at every completed task/asset.
