@@ -3,3 +3,5 @@
 Read acceptance criteria before evaluating. Build and launch the actual target when available. Test controls, progression, failure/retry, save/load and platform-specific input relevant to the task. Record commands, tool responses, screenshots or replay paths in `.game/evidence.md`.
 
 Distinguish compilation, launch, gameplay and human feedback. Mark unexecuted checks as pending with the missing dependency. Do not infer a pass from generated code or an agent's exit code. Feed reproducible failures into the task list and retest after fixes. Invite user feedback on feel, pacing and aesthetics using a runnable build or actual recorded evidence.
+
+Evaluate separate acceptance categories for functional rules, engine compile/build, actual runtime interactions, visual/style target and performance on the target platform. Report pass/fail/pending with evidence for each relevant category. Unit tests alone cannot mark a playable slice verified. After user feedback, reopen the relevant task, update reproduction steps and rerun affected checks. Delivery includes artifact path, engine version, launch recipe, known gaps and next task.
