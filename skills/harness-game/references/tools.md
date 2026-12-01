@@ -9,3 +9,15 @@ Discover tools exposed by the current client's MCP/plugin interface. Prefer inst
 For Meshy or Tripo, record service, request parameters, job ID, status, output path and source/license in `.game/assets.md`. Persist job ID immediately after submission. Query an existing job before resubmitting after interruption. Validate scale, axes, topology, materials and texture budgets before importing. Use available assets or placeholders when appropriate and record replacement work.
 
 Keep credentials in the client's secret configuration or environment, outside project notes. Provide a concrete fallback when a tool is unavailable. This skill supplies the workflow; actual engine/service execution requires configured tools on the user's system.
+
+## Setup assistance is an active task
+
+Before implementing a task, list only its required capabilities and inspect actual availability. Search configured executable paths as well as PATH. Distinguish installed, executable, connected and task-verified. An executable version check alone does not verify export, build or editor control.
+
+If a required tool is missing, give the user a concrete setup recipe in their shell and OS. Include official download/documentation URL verified at time of use, required version/modules, installation path, exact connection steps for their client, a minimal probe, expected success and troubleshooting for observed errors. Execute authorized setup where the environment permits. If the user's machine is inaccessible, provide the steps and wait for the relevant output. Avoid asking the user to diagnose vague "tool missing" messages.
+
+For Windows label CMD and PowerShell commands correctly and quote absolute paths. Unity needs Editor rather than only Hub; check the project's pinned Editor version and modules for the actual target. Blender CLI needs blender.exe and a background script/export probe. MCP additionally needs a compatible add-on/server, client registration, running editor where required and an actual discovery/read call.
+
+For Tripo/Meshy verify CLI/API/MCP authentication and account capabilities using non-generating calls first. Explain credits before chargeable generation and follow the user's spending authorization. Never invent success when a service cannot be reached.
+
+Missing engine access must not trigger an unapproved switch to a web prototype. Offer the tool setup or a clearly scoped alternative and obtain the user's choice only if the alternative changes the agreed plan. Save successful exact commands and paths for later sessions.
