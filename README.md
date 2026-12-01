@@ -66,3 +66,20 @@ Tham chiếu cấu trúc skill của client
 - https://code.claude.com/docs/en/skills
 - https://geminicli.com/docs/cli/tutorials/skills-getting-started/
 - https://opencode.ai/docs/skills/
+
+
+## Cập nhật workflow và công cụ
+
+Từ thư mục repo sau khi git pull, chạy:
+
+```sh
+python install.py --project "D:/Games/MyGame" --client codex --update
+```
+
+--update sao lưu các file harness khác nội dung vào .harness-game/backups trước khi thay thế. Tài liệu thiết kế và cơ sở dữ liệu trong .game được giữ. Chạy tương tự với từng client đã cài. Yêu cầu agent đọc lại skill sau cập nhật.
+
+Workflow hiện có Discovery → Design → Setup → Preproduction → Production → Delivery. “Tiếp tục” tiếp tục giai đoạn đang làm. “Bắt đầu” xử lý các điều kiện còn thiếu trước khi triển khai. Agent cần chủ động đề xuất và hỏi tiếp khi brainstorming còn thiếu quyết định quan trọng. Trạng thái giai đoạn và các việc chờ lưu trong .game/status.md theo hướng dẫn skill.
+
+Setup yêu cầu xác minh công cụ phù hợp với task. Khi thiếu, agent cung cấp hướng dẫn cài/kết nối theo OS và shell, xác minh tài liệu chính thức, chạy probe thực tế. Đổi engine, nền tảng hoặc mốc chất lượng cần theo quyết định người dùng. Preproduction bổ sung task dependencies, asset budgets, scene plan và mục tiêu hiệu năng. Verification phân biệt kiểm thử logic, build, chơi thử, hình ảnh và hiệu năng.
+
+Các quy tắc giai đoạn được thực hiện bằng hướng dẫn cho agent. Chưa có cơ chế bắt buộc chặn mọi thao tác của client. Chưa kiểm thử end-to-end trên Codex Windows hoặc engine thật. Kiểm thử tự động bao phủ runtime và installer; đã kiểm tra nâng cấp có sao lưu và giữ thiết kế project.
