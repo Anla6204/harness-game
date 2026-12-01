@@ -5,7 +5,7 @@ description: Build games with persistent project context. Use for game ideas, br
 
 # Game development workflow
 
-Work in the user's language. Load only the relevant reference below. Treat each role as a focused workflow within the current agent.
+Work in the user's language. For unresolved design choices, use the client's native structured question tool when available and permitted. Read the Interactive questions section in references/discovery.md before asking; use chat choices only when the tool is unavailable. Apply this to gameplay and narrative discussions as well. Load only the relevant reference below. Treat each role as a focused workflow within the current agent.
 
 1. Locate the project root and read existing project instructions. Inspect `.game/brief.md`, Git status and the current task checkpoint before changing files.
 2. For a new project, clarify the idea then initialize using `python .harness-game/game_harness.py init --idea "agreed brief"`. Run from the game project root. Preserve existing `.game` state.
