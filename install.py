@@ -5,7 +5,7 @@ from datetime import datetime
 import shutil
 
 CLIENTS = {'codex': ('.agents/skills', 'AGENTS.md'), 'claude': ('.claude/skills', 'CLAUDE.md'), 'gemini': ('.gemini/skills', 'GEMINI.md'), 'opencode': ('.opencode/skills', 'AGENTS.md')}
-MARKER = '<!-- harness-game -->'
+CLIENTS['antigravity'] = CLIENTS['codex']
 
 def install(project, client, update=False):
     source = Path(__file__).resolve().parent
@@ -20,7 +20,9 @@ def install(project, client, update=False):
             raise ValueError(f'Existing file differs: {path}. Back it up and remove it before upgrading.')
     target = project / instructions
     existing = target.read_text(encoding='utf-8') if target.exists() else ''
-    marker = f'<!-- harness-game:{client} -->'
+    # Codex and Antigravity share the same workspace rule and skill files.
+    rule_owner = 'codex' if client == 'antigravity' else client
+    marker = f'<!-- harness-game:{rule_owner} -->'
     block = f'{marker}\nFor game creation, gameplay, narrative, assets, engine setup or playtesting, read {directory}/harness-game/SKILL.md and follow the relevant workflow. Resume from project state before asking repeated questions.\n{marker}'
     if marker in existing and block not in existing:
         raise ValueError(f'Existing harness instructions differ in {target}')
