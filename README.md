@@ -18,6 +18,7 @@ Chọn **một lệnh** tương ứng với client. Thay `D:\Games\MyGame` bằn
 |---|---|---|
 | Codex Desktop (project local), CLI hoặc IDE | `python "D:\Games\harness-game\install.py" --project "D:\Games\MyGame" --client codex` | `.agents/skills/harness-game/`, `AGENTS.md` |
 | Claude Code | `python "D:\Games\harness-game\install.py" --project "D:\Games\MyGame" --client claude` | `.claude/skills/harness-game/`, `CLAUDE.md` |
+| Google Antigravity IDE (Gemini) | `python "D:\Games\harness-game\install.py" --project "D:\Games\MyGame" --client antigravity` | `.agents/skills/harness-game/`, `AGENTS.md` |
 | Gemini CLI | `python "D:\Games\harness-game\install.py" --project "D:\Games\MyGame" --client gemini` | `.gemini/skills/harness-game/`, `GEMINI.md` |
 | OpenCode, kể cả khi chạy model DeepSeek | `python "D:\Games\harness-game\install.py" --project "D:\Games\MyGame" --client opencode` | `.opencode/skills/harness-game/`, `AGENTS.md` |
 
@@ -29,6 +30,12 @@ python3 "$HOME/harness-game/install.py" --project "$HOME/Games/MyGame" --client 
 ```
 
 Bộ cài thêm hướng dẫn vào file dự án hiện có và chép CLI vào `.harness-game/game_harness.py`. Muốn dùng nhiều client, chạy bộ cài cho từng client trên **cùng thư mục project**. Model DeepSeek chọn theo cấu hình OpenCode. Các website chat độc lập nằm ngoài phạm vi bộ cài.
+
+## Dùng với Gemini trong Antigravity IDE
+
+Mở thư mục gốc của project game trong Antigravity IDE. Trong bảng Agent, mở **… → Customizations → Skills** để kiểm tra `harness-game`, sau đó gửi “Dùng harness-game để đọc trạng thái project và tiếp tục task hiện tại”. Codex và Antigravity dùng chung skill và hướng dẫn trong workspace. Nếu đã cài bằng `--client codex`, Antigravity có thể dùng ngay các tệp đó. Để nâng cấp từ repo mới nhất, dùng `--client antigravity --update` theo phần cập nhật bên dưới.
+
+[Tài liệu skill của Antigravity IDE](https://antigravity.google/docs/ide/skills)
 
 ## Mở agent và chạy thử
 
