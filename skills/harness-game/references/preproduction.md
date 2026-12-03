@@ -7,3 +7,5 @@ Specify level layout and navigation, camera and input mappings, interaction dist
 Record an asset list in .game/assets.md with priority, source, style reference, dimensions, polygon/texture budgets, collision, rigging/animation and target format. Establish scale and axes through a test import. Use approved placeholders only for the agreed prototype milestone.
 
 Choose target hardware, resolution and a performance budget. Create a build-and-launch recipe after verification. Agree on which requirements the first slice demonstrates. Persist deferred work so later agents do not expand scope accidentally.
+
+For visual work, establish the art direction and representative scene using [visual quality](visual-quality.md) before scaling asset production.
