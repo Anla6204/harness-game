@@ -7,3 +7,5 @@ Distinguish compilation, launch, gameplay and human feedback. Mark unexecuted ch
 Evaluate separate acceptance categories for functional rules, engine compile/build, actual runtime interactions, visual/style target and performance on the target platform. Report pass/fail/pending with evidence for each relevant category. Unit tests alone cannot mark a playable slice verified. After user feedback, reopen the relevant task, update reproduction steps and rerun affected checks. Delivery includes artifact path, engine version, launch recipe, known gaps and next task.
 
 Collect intermediate validation evidence and proceed with other ready tasks within the phase. Consolidate manual playtesting and subjective review at the agreed phase milestone. Apply budget.md early-stop policy at every completed task/asset.
+
+Apply [visual quality](visual-quality.md) to visually changed assets and scenes. Track engine captures and visual acceptance separately from successful import or build.
