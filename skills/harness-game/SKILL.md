@@ -17,6 +17,9 @@ Work in the user's language. First read [lifecycle](references/lifecycle.md) and
    - Slice planning, assets and scene budgets → [preproduction](references/preproduction.md)
    - Implementation or debugging → [build](references/build.md)
    - Playtesting or delivery → [verify](references/verify.md)
+   - Art direction, asset fidelity or graphics polish → [visual quality](references/visual-quality.md)
+
+   For any task that creates or changes visuals, apply the visual-quality workflow alongside the main task.
 5. Record user-approved decisions with `python .harness-game/game_harness.py decision "decision and rationale"`. Mark replaced decisions explicitly by their ID. Keep proposals and unanswered questions in `.game/design.md`.
 6. After each meaningful change and before ending a turn, run `python .harness-game/game_harness.py checkpoint --task TASK "completed work; changed files; tests and evidence; pending work; next action"`.
 7. On model handoff, retain the project and `.game` directory. Review current files against the latest checkpoint. Resume pending work. Reuse existing asset job IDs.
