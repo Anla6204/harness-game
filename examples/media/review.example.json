@@ -1,0 +1,19 @@
+{
+  "job_id": "REPLACE_WITH_JOB_ID",
+  "output_sha256": "REPLACE_WITH_OUTPUT_SHA256_FROM_SHOW",
+  "inspector": "REPLACE_WITH_AGENT_OR_HUMAN_WHO_INSPECTED",
+  "engine_build": "REPLACE_WITH_ENGINE_VERSION_AND_BUILD",
+  "captures": [
+    ".game/evidence/cart-in-engine.png"
+  ],
+  "checks": {
+    "Silhouette and proportions match approved direction at gameplay distance": {
+      "status": "pending",
+      "observation": "Awaiting actual engine inspection."
+    },
+    "Materials and lighting remain readable in the actual engine": {
+      "status": "pending",
+      "observation": "Awaiting actual engine inspection."
+    }
+  }
+}

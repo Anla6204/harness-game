@@ -1,0 +1,19 @@
+{
+  "asset_id": "street-ambience-music-r1",
+  "phase": "visual-slice",
+  "provider": "elevenlabs",
+  "model": "music_v1",
+  "operation": "audio.music",
+  "prompt": "Original understated instrumental urban evening background, warm and playful, low intensity, leaves room for street ambience and dialogue, no vocals.",
+  "references": [],
+  "params": {
+    "duration_seconds": 30,
+    "instrumental": true
+  },
+  "art_direction": ".game/audio-direction.md",
+  "acceptance": [
+    "Music mood matches the scene without masking gameplay cues",
+    "Transitions and loudness are checked in the actual game"
+  ],
+  "license_note": "Generated via configured provider; verify current account output rights before distribution."
+}

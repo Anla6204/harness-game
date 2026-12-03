@@ -47,6 +47,11 @@ def packet(root, db, role, task):
         "choices and verify required tools first. Follow the installed harness-game lifecycle skill. "
         "Never silently switch engine or delivery platform. During brainstorming propose and ask "
         "the next consequential question. Respect read-only mode and identify unsaved decisions.",
+        "For media work, read .game/art-direction.md, .game/audio-direction.md and the installed "
+        "references/media-providers.md when applicable. Use .harness-game/media_harness.py list "
+        "to resume recorded provider jobs before generating. Reuse existing job IDs and preserve "
+        "source files. Provider success is not visual/audio acceptance; inspect engine evidence. "
+        "Stay inside the authorized media batch; never invent spending approval.",
         "# Brief", brief,
         "# Confirmed decisions", json.dumps(decisions, ensure_ascii=False),
         "# Current task", task, "# Latest checkpoint", json.dumps(checkpoints, ensure_ascii=False),
@@ -123,3 +128,4 @@ if __name__ == "__main__":
     except (ValueError, FileExistsError) as error:
         print(str(error), file=sys.stderr)
         raise SystemExit(2)
+

@@ -1,0 +1,19 @@
+{
+  "asset_id": "customer-dialogue-r1",
+  "phase": "visual-slice",
+  "provider": "elevenlabs",
+  "model": "eleven_multilingual_v2",
+  "operation": "audio.speech",
+  "prompt": "Cho em một ly trà tắc ít đá nha.",
+  "references": [],
+  "params": {
+    "voice_id": "REPLACE_WITH_AUTHORIZED_VOICE_ID",
+    "language_code": "vi"
+  },
+  "art_direction": ".game/audio-direction.md",
+  "acceptance": [
+    "Vietnamese words and regional delivery match the approved character",
+    "Dialogue is intelligible in the actual gameplay mix"
+  ],
+  "license_note": "Generated via configured provider; verify current account output rights before distribution."
+}

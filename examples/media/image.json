@@ -1,0 +1,20 @@
+{
+  "asset_id": "tea-cart-concept-r1",
+  "phase": "visual-slice",
+  "provider": "openai",
+  "model": "gpt-image-1.5",
+  "operation": "image.generate",
+  "prompt": "Design reference of a Vietnamese street tea cart. Match the project's agreed realistic style: believable stainless steel, subtle wear, small wheels, practical handles. Full isolated object, neutral lighting, three-quarter view, no people, no text, no background clutter.",
+  "references": [],
+  "params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "background": "transparent"
+  },
+  "art_direction": ".game/art-direction.md",
+  "acceptance": [
+    "Silhouette and proportions match approved direction at gameplay distance",
+    "Materials and lighting remain readable in the actual engine"
+  ],
+  "license_note": "Generated via configured provider; verify current account output rights before distribution."
+}

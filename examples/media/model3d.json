@@ -1,0 +1,23 @@
+{
+  "asset_id": "tea-cart-model-r1",
+  "phase": "visual-slice",
+  "provider": "tripo",
+  "model": "v3.1-20260211",
+  "operation": "model3d.image",
+  "prompt": "Build the selected tea-cart concept as a game prop; planned cleanup in Blender and Unity import.",
+  "references": [
+    ".game/references/tea-cart.png"
+  ],
+  "params": {
+    "face_limit": 20000,
+    "texture": true,
+    "pbr": true
+  },
+  "art_direction": ".game/art-direction.md",
+  "acceptance": [
+    "Proportions, scale and pivot fit the approved cart",
+    "PBR materials render correctly in Unity under gameplay lighting",
+    "Topology, collision and measured rendering cost fit scene budget"
+  ],
+  "license_note": "Generated via configured provider; verify current account output rights before distribution."
+}

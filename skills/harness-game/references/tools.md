@@ -10,6 +10,8 @@ For Meshy or Tripo, record service, request parameters, job ID, status, output p
 
 Keep credentials in the client's secret configuration or environment, outside project notes. Provide a concrete fallback when a tool is unavailable. This skill supplies the workflow; actual engine/service execution requires configured tools on the user's system.
 
+For provider-based images, 3D and audio, follow [media providers](media-providers.md). The bundled media CLI supports direct OpenAI image, Tripo v3 and ElevenLabs APIs plus a ledger for external MCP/CLI/plugin tools. Run its `doctor` before configuring anything new. Use `doctor --probe` only for non-generating connection checks. Record exact model and capability evidence; a successful auth probe does not verify generation or asset quality.
+
 ## Setup assistance is an active task
 
 Before implementing a task, list only its required capabilities and inspect actual availability. Search configured executable paths as well as PATH. Distinguish installed, executable, connected and task-verified. An executable version check alone does not verify export, build or editor control.
@@ -21,3 +23,4 @@ For Windows label CMD and PowerShell commands correctly and quote absolute paths
 For Tripo/Meshy verify CLI/API/MCP authentication and account capabilities using non-generating calls first. Explain credits before chargeable generation and follow the user's spending authorization. Never invent success when a service cannot be reached.
 
 Missing engine access must not trigger an unapproved switch to a web prototype. Offer the tool setup or a clearly scoped alternative and obtain the user's choice only if the alternative changes the agreed plan. Save successful exact commands and paths for later sessions.
+

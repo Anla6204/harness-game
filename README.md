@@ -2,6 +2,22 @@
 
 Bộ hướng dẫn làm game cho agent có quyền đọc và chạy lệnh trong project. Harness giúp brainstorm, lập kế hoạch, xác minh công cụ, triển khai và lưu tiến độ để tiếp tục qua nhiều phiên.
 
+## Ảnh, 3D và âm thanh qua provider
+
+Harness có CLI tạo media độc lập: OpenAI cho ảnh/chỉnh ảnh, Tripo v3 cho 3D,
+ElevenLabs cho SFX/thoại/nhạc; cũng ghi nhận đầu ra từ MCP/CLI/plugin sẵn có của
+agent. Không cần cài OhMyGame. Harness vẫn điều phối game, Unity/Blender và kiểm
+tra chất lượng trong engine.
+
+Mỗi asset lưu recipe, hash tham chiếu, provider/model, mã job, file nguồn và bằng
+chứng review để chuyển agent mà không tạo lại. Có giới hạn số lần tạo theo giai
+đoạn đã được cho phép; mặc định chưa cho phép gọi API trả phí. File được tạo xong
+vẫn phải xem/nghe và kiểm tra trong game mới được ghi nhận chất lượng.
+
+Xem [hướng dẫn provider, cài đặt, budget và phục hồi job](docs/media-providers.md).
+Các adapter đã kiểm thử bằng phản hồi giả lập; cần xác minh bằng tài khoản và
+công cụ thực tế trước khi sản xuất. API key/credits độc lập với gói coding agent.
+
 ## Cài vào project game
 
 Chuẩn bị Git, Python 3.10+ và client agent bạn muốn dùng. Bộ cài dùng thư viện chuẩn Python. Trên Windows, nếu máy dùng Python Launcher, thay `python` bằng `py -3`.
@@ -86,3 +102,4 @@ Chạy kiểm thử từ repo nguồn:
 ```sh
 python -m unittest discover -s tests -v
 ```
+

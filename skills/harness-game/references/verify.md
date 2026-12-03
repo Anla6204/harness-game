@@ -9,3 +9,6 @@ Evaluate separate acceptance categories for functional rules, engine compile/bui
 Collect intermediate validation evidence and proceed with other ready tasks within the phase. Consolidate manual playtesting and subjective review at the agreed phase milestone. Apply budget.md early-stop policy at every completed task/asset.
 
 Apply [visual quality](visual-quality.md) to visually changed assets and scenes. Track engine captures and visual acceptance separately from successful import or build.
+
+For generated media, record a ledger review using the exact source hash and evidence from the actual engine/build. For sound listen to the exported file and in-game mix, including loop seams, clipping, loudness, dialogue intelligibility and gameplay timing. If inspection/listening is unavailable, keep relevant criteria pending and continue independent phase tasks. Provider metadata or file signatures alone cannot pass a quality review.
+
