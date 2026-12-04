@@ -14,9 +14,9 @@ def install(project, client, update=False):
     for path in (source / 'skills/harness-game/references').glob('*.md'):
         files[project / directory / 'harness-game/references' / path.name] = path.read_bytes()
     files[project / '.harness-game/game_harness.py'] = (source / 'game_harness.py').read_bytes()
-    for name in ('media_harness.py', 'media_providers.py', 'THIRD_PARTY_NOTICES.md'):
+    for name in ('media_harness.py', 'media_providers.py', 'task_harness.py', 'task_worker.py', 'docs/unity-asset-checks.md', 'THIRD_PARTY_NOTICES.md'):
         files[project / '.harness-game' / name] = (source / name).read_bytes()
-    for folder in ('examples/media', 'third_party/ohmygame'):
+    for folder in ('examples/media', 'examples/tasks', 'unity', 'third_party/ohmygame'):
         for path in (source / folder).rglob('*'):
             if path.is_file():
                 files[project / '.harness-game' / path.relative_to(source)] = path.read_bytes()

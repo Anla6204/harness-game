@@ -52,6 +52,8 @@ def packet(root, db, role, task):
         "to resume recorded provider jobs before generating. Reuse existing job IDs and preserve "
         "source files. Provider success is not visual/audio acceptance; inspect engine evidence. "
         "Stay inside the authorized media batch; never invent spending approval.",
+        "For a coordinated phase, the lead reads task_harness.py status PHASE and handoff PHASE. "
+        "Give assigned workers the scoped task packet instead of this full phase prompt.",
         "# Brief", brief,
         "# Confirmed decisions", json.dumps(decisions, ensure_ascii=False),
         "# Current task", task, "# Latest checkpoint", json.dumps(checkpoints, ensure_ascii=False),

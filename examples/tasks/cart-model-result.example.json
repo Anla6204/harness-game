@@ -1,0 +1,19 @@
+{
+  "summary": "Replace with the work actually performed and the paths the integrator needs.",
+  "changed": ["Work/CartModel/cart.glb", "Work/CartModel/turntable.png", "Work/CartModel/export-notes.md"],
+  "evidence": ["Work/CartModel/turntable.png", "Work/CartModel/export-notes.md"],
+  "checks": [
+    {
+      "criterion": "Exported cart dimensions and wheel pivots match the project reference.",
+      "status": "pending",
+      "observation": "Replace with the measured dimensions, pivot check and reference used."
+    },
+    {
+      "criterion": "The turntable shows the approved materials and silhouette from four sides.",
+      "status": "pending",
+      "observation": "Replace with the observations from the actual turntable."
+    }
+  ],
+  "media_jobs": [],
+  "next_action": "Replace with the integration step or the remaining blocker."
+}

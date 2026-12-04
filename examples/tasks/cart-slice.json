@@ -1,0 +1,53 @@
+{
+  "phase": "cart-slice",
+  "goal": "Review the look and rolling sound of a street cart together in one Unity test scene.",
+  "exit_criteria": [
+    "A playable build uses the reviewed model and wheel loop.",
+    "The phase review includes a gameplay-camera capture, an in-game audio recording and remaining issues."
+  ],
+  "max_parallel": 2,
+  "tasks": [
+    {
+      "id": "cart-model",
+      "role": "assets",
+      "goal": "Clean up the approved cart model in Blender and export it with its textures. Save the unit scale, wheel pivot measurements and a turntable under Work/CartModel.",
+      "depends_on": [],
+      "reads": ["SourceArt/Cart"],
+      "writes": ["Work/CartModel"],
+      "resources": [],
+      "tools": ["blender"],
+      "acceptance": [
+        "Exported cart dimensions and wheel pivots match the project reference.",
+        "The turntable shows the approved materials and silhouette from four sides."
+      ]
+    },
+    {
+      "id": "wheel-loop",
+      "role": "audio",
+      "goal": "Edit an approved wheel recording into a rolling loop. Save the WAV and listening notes under Work/WheelAudio.",
+      "depends_on": [],
+      "reads": ["SourceAudio/Cart"],
+      "writes": ["Work/WheelAudio"],
+      "resources": [],
+      "tools": ["audio editor"],
+      "acceptance": [
+        "The exported wheel loop repeats without an audible click.",
+        "The listening notes identify the source recording and loop points."
+      ]
+    },
+    {
+      "id": "unity-integration",
+      "role": "implementation",
+      "goal": "Integrate both accepted outputs into a dedicated Unity test scene. Run it, export a build and capture the cart rolling from the gameplay camera.",
+      "depends_on": ["cart-model", "wheel-loop"],
+      "reads": ["Work/CartModel", "Work/WheelAudio"],
+      "writes": ["unity/NguyenHue/Assets/CartSlice", "unity/NguyenHue/Builds/CartSlice", "Work/CartReview"],
+      "resources": ["unity-editor"],
+      "tools": ["unity"],
+      "acceptance": [
+        "The exported build launches into the cart test scene.",
+        "The gameplay capture shows the accepted model moving with audible wheel playback."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,18 @@
 
 Bộ hướng dẫn làm game cho agent có quyền đọc và chạy lệnh trong project. Harness giúp brainstorm, lập kế hoạch, xác minh công cụ, triển khai và lưu tiến độ để tiếp tục qua nhiều phiên.
 
+## Phân việc cho subagent
+
+Agent chính có thể giao các task độc lập trong cùng giai đoạn cho subagent của client. Mỗi task có phạm vi file, tài nguyên cần dùng và tiêu chí nghiệm thu. Bảng task trong project giúp ngăn hai worker cùng nhận một việc, cho biết task nào đang chờ, và lưu kết quả để bàn giao giữa các phiên. Agent chính kiểm tra kết quả rồi tiếp tục công việc. Bạn review bản tổng hợp ở cuối giai đoạn.
+
+Trong project đã cài harness, có thể giao việc bằng câu sau.
+
+> Đọc lại harness-game và tiến độ hiện tại. Chuyển các việc còn lại của giai đoạn đã chốt vào bảng task. Cho phép dùng tối đa hai subagent cùng lúc khi công việc độc lập. Agent chính giữ scene Unity và ngân sách provider, kiểm tra kết quả rồi làm tiếp đến mốc review.
+
+Nếu phiên có công cụ giao việc, agent chính dùng công cụ đó. Phiên chỉ có một agent vẫn có thể làm tuần tự trên cùng bảng. Với CLI cục bộ đã được phép dùng, bộ chạy đi kèm có thể khởi chạy một worker cho mỗi lệnh. [Hướng dẫn chia việc, nhận kết quả và đổi agent](docs/task-agents.md).
+
+Với asset đã nhập vào Unity, có thể chạy bộ kiểm tra trong Editor và đính kèm báo cáo JSON vào task. [Cách kiểm tra asset Unity](docs/unity-asset-checks.md).
+
 ## Ảnh, 3D và âm thanh qua provider
 
 Harness có CLI tạo media độc lập: OpenAI cho ảnh/chỉnh ảnh, Tripo v3 cho 3D,

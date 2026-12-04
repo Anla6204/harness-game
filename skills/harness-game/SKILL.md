@@ -5,7 +5,7 @@ description: Build games with persistent project context. Use for game ideas, br
 
 # Game development workflow
 
-Work in the user's language. First read [lifecycle](references/lifecycle.md) and resume the current phase. Treat 'continue' as continuation of that phase and 'start' as authorization to resolve its prerequisites before production. For unresolved design choices, use the client's native structured question tool when available and permitted. Read the Interactive questions section in references/discovery.md before asking; use chat choices only when the tool is unavailable. Apply this to gameplay and narrative discussions as well. Load only the relevant reference below. Treat each role as a focused workflow within the current agent.
+Work in the user's language. First read [lifecycle](references/lifecycle.md) and resume the current phase. Treat 'continue' as continuation of that phase and 'start' as authorization to resolve its prerequisites before production. For unresolved design choices, use the client's native structured question tool when available and permitted. Read the Interactive questions section in references/discovery.md before asking; use chat choices only when the tool is unavailable. Apply this to gameplay and narrative discussions as well. Load only the relevant reference below. The lead owns the phase. When assigned one worker packet, follow only that assignment, its tools, paths and return contract.
 
 1. Locate the project root and read existing project instructions. Inspect `.game/brief.md`, Git status and the current task checkpoint before changing files.
 2. For a new project, clarify the idea then initialize using `python .harness-game/game_harness.py init --idea "agreed brief"`. Run from the game project root. Preserve existing `.game` state.
@@ -15,6 +15,7 @@ Work in the user's language. First read [lifecycle](references/lifecycle.md) and
    - Gameplay, missions or story → [design](references/design.md)
    - Engines, MCP, CLI, Blender, Meshy or Tripo → [tools](references/tools.md)
    - Slice planning, assets and scene budgets → [preproduction](references/preproduction.md)
+   - Coordinating a phase, delegating independent work, or switching agents → [task agents](references/task-agents.md)
    - Implementation or debugging → [build](references/build.md)
    - Playtesting or delivery → [verify](references/verify.md)
    - Art direction, asset fidelity or graphics polish → [visual quality](references/visual-quality.md)
@@ -31,6 +32,8 @@ Keep full logs and large media in files. Put paths and brief outcomes in checkpo
 For authorized production, continue through the agreed phase and consolidate human review at its end. At every task/asset boundary follow references/budget.md; stop and hand off when an applicable measured remaining budget is below 5%. Treat unavailable telemetry as unknown. Read lifecycle.md for the full execution and review rules.
 
 ## Continuous work
+
+For a production phase with multiple tasks, register the approved remaining work in the task board. Follow [task agents](references/task-agents.md) to claim independent tasks, dispatch with available client tools, and verify returned evidence. The lead applies phase completion rules. Workers return after their assigned task.
 
 When the user authorizes continuous execution, apply the Turn completion contract in references/lifecycle.md before every final response. An intermediate build belongs in a progress update. Continue the remaining finite phase backlog in the same turn. Reuse current authorization and checkpoint after each task. Pause at the agreed phase review or a concrete stop condition.
 

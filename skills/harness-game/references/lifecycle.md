@@ -23,6 +23,8 @@ These are agent workflow instructions. They rely on the host agent following the
 
 ## Continuous execution and review milestones
 
+For a production backlog managed by the task board, [task agents](task-agents.md) defines assignment, conflict checks and lead review. On resumption read the board and the phase handoff before launching workers. The board is authoritative for task state, and Markdown holds design decisions and historical notes. A worker returns after one assignment and the lead continues the phase.
+
 At the start of an authorized phase, record its scope, task IDs, acceptance criteria and end-of-phase review milestone in .game/status.md. Reuse the approved design and existing authorization. Execute ready tasks in dependency order, validate, checkpoint, and continue to the next task. Intermediate assets and builds are internal checkpoints. Keep the user informed with brief progress updates.
 
 Collect subjective feel/art feedback for the phase review while continuing independent approved tasks. Pause earlier for an unresolved decision that materially changes scope, blocked required access, user cancellation, an actual quota interruption or the token stop condition below. A pending manual playtest alone does not block unrelated implementation. Do not claim the unperformed playtest passed. At phase completion, deliver one consolidated build, checks, known gaps and focused review questions.
@@ -49,3 +51,4 @@ End the turn only for completed phase exit criteria, a user request to stop, an 
 At a legitimate stop, report the phase outcome and remaining gaps. If it is an early stop, identify the unfinished task IDs and why each remaining path cannot proceed. Do not ask the user to repeat "continue" for work already authorized.
 
 The host can terminate a turn independently. A skill cannot reopen a finished turn or guarantee unattended execution across host limits. Cross-turn automation requires an external runner and is not implemented here.
+

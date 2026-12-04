@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "phase": "street-vendor-slice",
+  "expectedBuildTarget": "StandaloneWindows64",
+  "assets": [
+    {
+      "path": "Assets/Game/Prefabs/TeaCart.prefab",
+      "minSize": { "x": 0.6, "y": 0.8, "z": 1.0 },
+      "maxSize": { "x": 1.2, "y": 1.8, "z": 2.2 },
+      "maxTriangles": 30000,
+      "maxTextureDimension": 2048,
+      "materials": "required",
+      "solidCollider": "required"
+    }
+  ]
+}

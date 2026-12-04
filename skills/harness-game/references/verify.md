@@ -12,3 +12,4 @@ Apply [visual quality](visual-quality.md) to visually changed assets and scenes.
 
 For generated media, record a ledger review using the exact source hash and evidence from the actual engine/build. For sound listen to the exported file and in-game mix, including loop seams, clipping, loudness, dialogue intelligibility and gameplay timing. If inspection/listening is unavailable, keep relevant criteria pending and continue independent phase tasks. Provider metadata or file signatures alone cannot pass a quality review.
 
+For Unity model/prefab imports, use the optional Editor checker and JSON policy supplied in `.harness-game/unity/`. Follow `.harness-game/docs/unity-asset-checks.md` to collect measurements for that exact import. Attach the report as task evidence. Runtime frame time, visual fidelity and play feel still require their own captures or measurements.
