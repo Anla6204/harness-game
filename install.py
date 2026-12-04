@@ -16,7 +16,7 @@ def install(project, client, update=False):
     files[project / '.harness-game/game_harness.py'] = (source / 'game_harness.py').read_bytes()
     for name in ('media_harness.py', 'media_providers.py', 'task_harness.py', 'task_worker.py', 'docs/unity-asset-checks.md', 'THIRD_PARTY_NOTICES.md'):
         files[project / '.harness-game' / name] = (source / name).read_bytes()
-    for folder in ('examples/media', 'examples/tasks', 'unity', 'third_party/ohmygame'):
+    for folder in ('examples/media', 'examples/tasks', 'examples/assets', 'unity', 'third_party/ohmygame'):
         for path in (source / folder).rglob('*'):
             if path.is_file():
                 files[project / '.harness-game' / path.relative_to(source)] = path.read_bytes()
@@ -56,4 +56,3 @@ if __name__ == '__main__':
         install(args.project.resolve(), args.client, args.update)
     except ValueError as error:
         parser.exit(2, str(error) + '\n')
-

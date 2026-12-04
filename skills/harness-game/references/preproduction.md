@@ -10,3 +10,5 @@ Choose target hardware, resolution and a performance budget. Create a build-and-
 
 For visual work, establish the art direction and representative scene using [visual quality](visual-quality.md) before scaling asset production.
 
+
+For each asset task, follow [asset sourcing and rights review](asset-sourcing.md). Include a provenance record and action-specific rights clearance in the acceptance criteria. Assign candidate searches independently; the lead checks rights before download, editing, provider upload or integration.

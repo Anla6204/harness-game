@@ -27,6 +27,8 @@ Before production resolve missing art direction, audio direction, tool access an
 
 Apply `budget.md` at every asset/task boundary and before chargeable calls. Model token quota, provider credits and this submission allowance are separate. Unknown token telemetry is not zero and not a stop reason. A media-budget blocker permits independent authorized coding work unless a global stop condition applies.
 
+Before preparing or resuming a production asset, follow [asset sourcing and rights review](asset-sourcing.md). Prefer a suitable cleared existing asset. Clear rights for each provider input and intended output use before submitting a generation or edit. Record the evidence in the asset's provenance record.
+
 ## Design the asset before requesting it
 
 1. Reuse existing suitable assets/jobs first. Create `.game/art-direction.md` and, for audio, `.game/audio-direction.md` from confirmed style, references, gameplay use and target hardware. Do not change previously agreed design.

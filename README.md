@@ -14,6 +14,10 @@ Nếu phiên có công cụ giao việc, agent chính dùng công cụ đó. Phi
 
 Với asset đã nhập vào Unity, có thể chạy bộ kiểm tra trong Editor và đính kèm báo cáo JSON vào task. [Cách kiểm tra asset Unity](docs/unity-asset-checks.md).
 
+## Tìm và kiểm tra quyền asset
+
+Mỗi task asset ưu tiên tìm mẫu có sẵn trên các nguồn phù hợp. Agent kiểm tra quyền tải, chỉnh sửa, phát hành và bàn giao trước khi dùng. Nếu có vấn đề, ưu tiên xác minh hoặc xin quyền, đáp ứng điều kiện giấy phép, rồi sửa riêng phần vướng nếu được phép. Thay toàn bộ chỉ khi các phương án giữ asset không đáp ứng. Khi thiếu mẫu phù hợp, dùng Tripo, chỉnh qua Blender nếu cần rồi mới cân nhắc dựng mới bằng Blender. [Quy trình và hồ sơ quyền asset](skills/harness-game/references/asset-sourcing.md).
+
 ## Ảnh, 3D và âm thanh qua provider
 
 Harness có CLI tạo media độc lập: OpenAI cho ảnh/chỉnh ảnh, Tripo v3 cho 3D,
@@ -114,4 +118,3 @@ Chạy kiểm thử từ repo nguồn:
 ```sh
 python -m unittest discover -s tests -v
 ```
-

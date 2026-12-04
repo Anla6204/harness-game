@@ -19,6 +19,7 @@ Work in the user's language. First read [lifecycle](references/lifecycle.md) and
    - Implementation or debugging → [build](references/build.md)
    - Playtesting or delivery → [verify](references/verify.md)
    - Art direction, asset fidelity or graphics polish → [visual quality](references/visual-quality.md)
+   - Source, license, repair or build an asset → [asset sourcing and rights review](references/asset-sourcing.md)
    - Generate/edit images, 3D or audio through API/MCP/CLI/plugin → [media providers](references/media-providers.md)
 
    For any task that creates or changes visuals, apply the visual-quality workflow alongside the main task.
@@ -36,4 +37,3 @@ For authorized production, continue through the agreed phase and consolidate hum
 For a production phase with multiple tasks, register the approved remaining work in the task board. Follow [task agents](references/task-agents.md) to claim independent tasks, dispatch with available client tools, and verify returned evidence. The lead applies phase completion rules. Workers return after their assigned task.
 
 When the user authorizes continuous execution, apply the Turn completion contract in references/lifecycle.md before every final response. An intermediate build belongs in a progress update. Continue the remaining finite phase backlog in the same turn. Reuse current authorization and checkpoint after each task. Pause at the agreed phase review or a concrete stop condition.
-
